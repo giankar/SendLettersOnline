@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.giankar/sendlettersonline",
+  "title": "SendLettersOnline",
+  "description": "Envoyez de vraies lettres par la poste depuis le Royaume-Uni, partout dans le monde, via votre IA.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sendlettersonline.co.uk/mcp",
+  "repository": {
+    "url": "https://github.com/giankar/SendLettersOnline",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sendlettersonline.co.uk/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Clé API SendLettersOnline au format « Bearer VOTRE_CLE ». À créer depuis votre compte sur sendlettersonline.co.uk/app/api-access.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
