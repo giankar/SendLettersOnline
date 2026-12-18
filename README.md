@@ -1,5 +1,15 @@
 # Send Letters Online: API and MCP
 
+<!-- Keep these links. Translations will automatically update with the README. -->
+[Deutsch](https://zdoc.app/de/giankar/SendLettersOnline) |
+[Español](https://zdoc.app/es/giankar/SendLettersOnline) |
+[Français](https://zdoc.app/fr/giankar/SendLettersOnline) |
+[日本語](https://zdoc.app/ja/giankar/SendLettersOnline) |
+[한국어](https://zdoc.app/ko/giankar/SendLettersOnline) |
+[Português](https://zdoc.app/pt/giankar/SendLettersOnline) |
+[Русский](https://zdoc.app/ru/giankar/SendLettersOnline) |
+[中文](https://zdoc.app/zh/giankar/SendLettersOnline)
+
 **Official website: [SendLettersOnline.co.uk](https://sendlettersonline.co.uk/)**
 
 Developer documentation and examples for sending physical letters through
