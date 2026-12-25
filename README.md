@@ -1,5 +1,7 @@
 # Send Letters Online: API and MCP
 
+[![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/?utm_source=badge&utm_medium=site&utm_campaign=badge)
+
 <!-- Keep these links. Translations will automatically update with the README. -->
 [Deutsch](https://zdoc.app/de/giankar/SendLettersOnline) |
 [Español](https://zdoc.app/es/giankar/SendLettersOnline) |
